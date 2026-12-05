@@ -2,6 +2,7 @@
 rgs,rg1,rg1,Central India,Terraform,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 rgs,rg2,rg2,West US,Terraform,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 rgs,rg3,tfstate-rg1,Central US,Terraform,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+rgs,rg4,pipeline-rg1,Central US,Terraform,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 stgs,vaistgsecure,rg1,IndiaSouthCentral,,vaistgsecure1,Standard,LRS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 stgs,stg2,tfstate-rg1,IndiaSouthCentral,,27sepstg22,Standard,LRS,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 blob,blob1,,,,,,,blob,private,27sepstg22,tfstate-rg1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
